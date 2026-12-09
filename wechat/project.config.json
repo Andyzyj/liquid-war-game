@@ -1,0 +1,8 @@
+{
+  "appid": "touristappid",
+  "projectname": "墨潮实验室",
+  "compileType": "game",
+  "setting": {
+    "es6": true
+  }
+}

@@ -1,0 +1,341 @@
+/* The ink edition uses the same controls and hit regions as the tide atlas. */
+html[data-skin='ink'] {
+  color-scheme: light;
+  --bg: #ede7d7;
+  --panel: #f5efdf;
+  --line: #b8b09b;
+  --muted: #645f51;
+  --dim: #797365;
+  --text: #292f29;
+  --aqua: #285954;
+  --bright: #184944;
+  --orange: #a34332;
+  --ink-seal: #963d31;
+  --ink-blue: #284957;
+  --ink-paper: #f4eddd;
+  --ink-border: #b5ac96;
+  --ink-serif:
+    'Songti SC', 'Hiragino Mincho ProN', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun',
+    Georgia, serif;
+}
+html[data-skin='ink'] body {
+  background:
+    radial-gradient(ellipse at 78% 0%, #f8f3e8 0, transparent 57%),
+    radial-gradient(ellipse at 8% 90%, #d9d0b751, transparent 52%), #ede7d7;
+}
+html[data-skin='ink'] .brand-mark {
+  background: #983e30;
+  color: #fff1d7;
+  border: 1px solid #843528;
+  border-radius: 5px 3px 5px 2px;
+  box-shadow:
+    inset 0 0 0 2px #bd7057,
+    inset 0 0 0 3px #9b4234;
+}
+html[data-skin='ink'] .brand strong,
+html[data-skin='ink'] .hero h1,
+html[data-skin='ink'] .card-name,
+html[data-skin='ink'] .sector strong,
+html[data-skin='ink'] .dialog h2,
+html[data-skin='ink'] .manual-row b {
+  font-family: var(--ink-serif);
+}
+html[data-skin='ink'] .brand strong {
+  letter-spacing: 0.13em;
+}
+html[data-skin='ink'] .brand small {
+  color: #746b58;
+}
+html[data-skin='ink'] .guide-open {
+  color: #394e48;
+}
+html[data-skin='ink'] .square {
+  color: #354840;
+  background: #f7f1e3b3;
+  border-color: #aaa38f;
+}
+html[data-skin='ink'] .hero {
+  border-color: #b5ab92;
+  border-radius: 3px;
+  background: #eae1cb;
+}
+html[data-skin='ink'] .hero-image {
+  background-image: var(--ink-cover, none);
+  background-size: cover;
+  background-position: 61% 54%;
+}
+html[data-skin='ink'] .hero:before {
+  background: linear-gradient(92deg, #f1ead9ef 0%, #f1ead9cd 15%, #f2ead954 34%, transparent 58%);
+}
+html[data-skin='ink'] .hero-copy {
+  color: #253832;
+  text-shadow: 0 1px 5px #f8f0dd;
+}
+html[data-skin='ink'] .hero h1 {
+  letter-spacing: 0.15em;
+  font-weight: 700;
+}
+html[data-skin='ink'] .scope {
+  display: none;
+}
+html[data-skin='ink'] .completion {
+  color: #494c40;
+}
+html[data-skin='ink'] .out-of {
+  color: #696456;
+}
+html[data-skin='ink'] .segments i {
+  background: #82775d60;
+}
+html[data-skin='ink'] .segments i.on {
+  background: var(--ink-seal);
+}
+
+html[data-skin='ink'] .level-card {
+  color: #29392f;
+  background: #ede5d1;
+  border: 1px solid #c2b69b;
+  border-radius: 2px;
+  box-shadow: 0 1px 2px #685e4210;
+}
+html[data-skin='ink'] .level-card:after {
+  background:
+    linear-gradient(90deg, #f5eedfee, #f4ecdcb3 17%, #efe8d52b 40%, transparent 57%),
+    linear-gradient(0deg, #ebe2ca5e, transparent 28%);
+}
+html[data-skin='ink'] .level-card.current {
+  border-color: #995441;
+  box-shadow: inset 0 0 0 1px #ac665552;
+}
+html[data-skin='ink'] .level-card.current:before {
+  background: var(--ink-seal);
+}
+html[data-skin='ink'] .card-name {
+  color: #25372f;
+  letter-spacing: 0.13em;
+  font-weight: 750;
+  text-shadow: 0 1px 3px #f7f0df;
+}
+html[data-skin='ink'] .card-no {
+  color: #5d5c4d;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 14px;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0.04em;
+}
+html[data-skin='ink'] .level-card.current .card-no,
+html[data-skin='ink'] .card-state.done {
+  color: var(--ink-seal);
+}
+html[data-skin='ink'] .card-state {
+  color: #526359;
+}
+html[data-skin='ink'] .card-state svg {
+  filter: drop-shadow(0 0 1px #fbf4de);
+}
+
+html[data-skin='ink'] body.mission-on,
+html[data-skin='ink'] .field-bezel {
+  background: #eee7d5;
+}
+html[data-skin='ink'] #mission {
+  color: #263830;
+}
+html[data-skin='ink'] .flight-hud {
+  background: linear-gradient(#f2ecdcf5 0%, #f2ecdcba 56%, #f1ebda00);
+}
+html[data-skin='ink'] .sector,
+html[data-skin='ink'] .flight-hud .square,
+html[data-skin='ink'] .objective-strip,
+html[data-skin='ink'] #notice {
+  background: #f4eddded;
+  color: #263f36;
+  border: 1px solid #958d77a8;
+  box-shadow: 0 1px 4px #39331f14;
+}
+html[data-skin='ink'] .square.skin-toggle[aria-pressed='true'] {
+  color: #88402f;
+  border-color: #a46a54;
+  background: #f0e3cd;
+}
+html[data-skin='ink'] .sector {
+  border-radius: 3px 9px 4px 6px;
+}
+html[data-skin='ink'] .sector b {
+  border-radius: 3px 2px 4px 2px;
+  color: #fff2dc;
+  border-color: #a0553f;
+  background: #974737;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 14px;
+}
+html[data-skin='ink'] .sector strong {
+  letter-spacing: 0.08em;
+}
+html[data-skin='ink'] .sector svg,
+html[data-skin='ink'] .timer svg {
+  color: #4f6257;
+}
+html[data-skin='ink'] .timer {
+  color: #2c3a32;
+  text-shadow:
+    0 1px 3px #faf3df,
+    0 0 6px #f5efdef0;
+}
+html[data-skin='ink'] .timer.urgent,
+html[data-skin='ink'] .timer.urgent svg {
+  color: #9d3828;
+}
+html[data-skin='ink'] .pop-team strong {
+  color: var(--ink-blue);
+}
+html[data-skin='ink'] .pop-team:not(.rival) i {
+  background: #365761;
+}
+html[data-skin='ink'] .pop-team.rival strong {
+  color: #8b392a;
+}
+html[data-skin='ink'] .pop-team strong {
+  text-shadow: 0 0 3px #f7f1e4;
+}
+html[data-skin='ink'] .pop-meter {
+  background: #ad5c45;
+}
+html[data-skin='ink'] .pop-meter span {
+  background: #3c5e67;
+  border-right-color: #e7dbc1;
+}
+html[data-skin='ink'] .flight-bottom {
+  background: linear-gradient(transparent, #e8dfc949);
+}
+html[data-skin='ink'] .objective-strip,
+html[data-skin='ink'] #notice {
+  border-radius: 4px 8px 5px 7px;
+}
+html[data-skin='ink'] .obj-glyph {
+  color: #805630;
+}
+html[data-skin='ink'] .objective-value b {
+  color: #303b32;
+}
+html[data-skin='ink'] .goal-track {
+  background: #c8bfa7;
+}
+html[data-skin='ink'] .goal-track i {
+  background: #944c35;
+}
+html[data-skin='ink'] .launch-chip,
+html[data-skin='ink'] .gate-chip,
+html[data-skin='ink'] .primary {
+  color: #fff4df;
+  background: #924232;
+  border-color: #733829;
+  border-radius: 3px 5px 3px 4px;
+  box-shadow:
+    inset 0 0 0 1px #e2ac782b,
+    0 1px 4px #2f261d19;
+}
+html[data-skin='ink'] .gate-chip:disabled {
+  color: #736e60;
+  background: #e5decbeb;
+  border-color: #bcb39e;
+}
+html[data-skin='ink'] #gesture > path {
+  stroke: #486f60;
+}
+html[data-skin='ink'] #gesture g > circle:first-of-type {
+  fill: #f5ecd9;
+  stroke: #536658;
+}
+html[data-skin='ink'] #gesture g > circle:nth-of-type(2) {
+  fill: #944c35;
+}
+html[data-skin='ink'] #gesture g > path {
+  fill: #f3e9d1;
+  stroke: #534a34;
+}
+
+html[data-skin='ink'] .backdrop {
+  background: #35392f7d;
+}
+html[data-skin='ink'] .dialog {
+  color: #2e382f;
+  background:
+    radial-gradient(ellipse at 85% 0, #e2d6b96b, transparent 66%),
+    linear-gradient(110deg, #f3ecda, #f8f2e5 56%, #eee4d0);
+  border: 1px solid #a9a18c;
+  border-radius: 3px;
+  box-shadow:
+    inset 0 0 0 3px #f4eddc,
+    inset 0 0 0 4px #b6ac904a,
+    0 20px 65px #33352247;
+}
+html[data-skin='ink'] .dialog-close {
+  background: transparent;
+  border: none;
+}
+html[data-skin='ink'] .dialog-emblem {
+  background: #dfdfca;
+  border-color: #8e9b82;
+  color: #36594c;
+  border-radius: 4px 8px 3px 6px;
+}
+html[data-skin='ink'] .dialog-emblem.failure {
+  color: #873d2c;
+  border-color: #b38c74;
+  background: #ebd7c1;
+}
+html[data-skin='ink'] .overline {
+  color: #865139;
+}
+html[data-skin='ink'] .dialog h2 {
+  letter-spacing: 0.11em;
+}
+html[data-skin='ink'] .dialog p {
+  color: #50584b;
+}
+html[data-skin='ink'] .manual-row,
+html[data-skin='ink'] .stats,
+html[data-skin='ink'] .stats > div + div {
+  border-color: #beb6a171;
+}
+html[data-skin='ink'] .manual-row svg {
+  color: #5d6a54;
+}
+html[data-skin='ink'] .manual-row p,
+html[data-skin='ink'] .stats small {
+  color: #5c6152;
+}
+html[data-skin='ink'] .stats b {
+  color: #345348;
+}
+html[data-skin='ink'] .secondary {
+  color: #374b3e;
+  background: #ece6d4;
+  border-color: #b9b09a;
+  border-radius: 3px;
+}
+html[data-skin='ink'] .text-btn {
+  color: #5d5849;
+}
+@media (hover: hover) {
+  html[data-skin='ink'] .square:hover,
+  html[data-skin='ink'] .secondary:hover {
+    background: #e3dec9;
+  }
+  html[data-skin='ink'] .guide-open:hover,
+  html[data-skin='ink'] .text-btn:hover {
+    color: #873f32;
+  }
+  html[data-skin='ink'] .primary:hover,
+  html[data-skin='ink'] .launch-chip:hover,
+  html[data-skin='ink'] .gate-chip:not(:disabled):hover {
+    background: #7e382b;
+  }
+  html[data-skin='ink'] .level-card:hover {
+    border-color: #97694e;
+  }
+  html[data-skin='ink'] .level-card:hover .card-name {
+    color: #813e30;
+  }
+}
